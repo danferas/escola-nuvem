@@ -34,4 +34,4 @@ Consolidar os conhecimentos adquiridos durante a formação, desenvolver habilid
 
 ---
 
-*Repositório de estudos e atividades desenvolvidas durante a formação na Escola da Nuvem.*
+Desenvolvido durante o Bootcamp de Tecnologia para Todos — Escola da Nuvem © 2026
